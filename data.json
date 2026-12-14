@@ -17,7 +17,7 @@
     },
     "crypto": {
       "label": "암호화폐",
-      "amount": 62732.50,
+      "amount": 62307.10,
       "color": "#FCAD70"
     },
     "realestate": {
@@ -5116,7 +5116,16 @@
       "crypto": 62732.50,
       "realestate": 333737,
       "pension": 66747
+    },
+    {
+      "date": "2026-12-14",
+      "total": 626683.57,
+      "cash": 1000,
+      "stocks": 162892.47,
+      "crypto": 62307.10,
+      "realestate": 333737,
+      "pension": 66747
     }
   ],
-  "lastUpdated": "2026-12-13"
+  "lastUpdated": "2026-12-14"
 }
