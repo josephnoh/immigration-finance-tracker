@@ -12,12 +12,12 @@
     },
     "stocks": {
       "label": "주식",
-      "amount": 166725.98,
+      "amount": 170833.47,
       "color": "#7BAAF7"
     },
     "crypto": {
       "label": "암호화폐",
-      "amount": 58941.90,
+      "amount": 60197.70,
       "color": "#FCAD70"
     },
     "realestate": {
@@ -5177,6 +5177,15 @@
       "cash": 1000,
       "stocks": 166725.98,
       "crypto": 58941.90,
+      "realestate": 333737,
+      "pension": 66747
+    },
+    {
+      "date": "2026-12-18",
+      "total": 632515.17,
+      "cash": 1000,
+      "stocks": 170833.47,
+      "crypto": 60197.70,
       "realestate": 333737,
       "pension": 66747
     }
